@@ -6,6 +6,17 @@
         <description>Updates for The Author’s Ledger Report Downloader for macOS.</description>
         <language>en</language>
         <item>
+            <title>1.0.16</title>
+            <pubDate>Tue, 01 Dec 2026 15:49:09 -0500</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.0.16</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Fixed a date check that could interrupt Amazon KDP report downloads and incorrectly ask you to sign in.
+- You can choose Sign In again when Email Developer is offered.
+]]></description>
+            <enclosure url="https://github.com/cybercrs/authors-ledger-report-downloader-downloads/releases/download/v1.0.16/ReportDownloader-1.0.16-18.zip" length="276806155" type="application/octet-stream" sparkle:edSignature="+5yg0voGraB0Muo1ugDJlq8tfq9zexY+eMhsZUnF0zyDHjYVKvMc7eA3zL2Fgxa72bc7UuKPNeLcblGwNzhHBA=="/>
+        </item>
+        <item>
             <title>1.0.15</title>
             <pubDate>Tue, 01 Dec 2026 13:59:13 -0500</pubDate>
             <sparkle:version>17</sparkle:version>
