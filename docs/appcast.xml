@@ -6,6 +6,19 @@
         <description>Updates for The Author’s Ledger Report Downloader for macOS.</description>
         <language>en</language>
         <item>
+            <title>2.0</title>
+            <pubDate>Sun, 06 Dec 2026 08:53:43 -0500</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Choose from 36 interface languages in App Options or follow your Mac’s language.
+- Download and process more report formats from distributor dashboards in other languages.
+- Keep using your current version of The Author’s Ledger. Reports that require Ledger 2.0 are saved on your Mac until a compatible Ledger is available to import them.
+- Improved sign-in recovery, report validation, and background performance.
+]]></description>
+            <enclosure url="https://github.com/cybercrs/authors-ledger-report-downloader-downloads/releases/download/v2.0/ReportDownloader-2.0-19.zip" length="277803150" type="application/octet-stream" sparkle:edSignature="WUPTXx9Gdtd/SyCIBg9jatQKpl3IBb5cFb3T/3yrC+B6WrqPKzY2Ti+uhsrCYzTusa5VhaxV+AFdZWmWBDAwBA=="/>
+        </item>
+        <item>
             <title>1.0.16</title>
             <pubDate>Tue, 01 Dec 2026 15:49:09 -0500</pubDate>
             <sparkle:version>18</sparkle:version>
