@@ -6,6 +6,16 @@
         <description>Updates for The Author’s Ledger Report Downloader for macOS.</description>
         <language>en</language>
         <item>
+            <title>2.0.1</title>
+            <pubDate>Mon, 07 Dec 2026 07:26:08 -0500</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[Improved Barnes & Noble Press syncing. The downloader now waits for temporary loading errors to clear and limits automatic retries. If the problem persists, choose Download Now to try again.
+]]></description>
+            <enclosure url="https://github.com/cybercrs/authors-ledger-report-downloader-downloads/releases/download/v2.0.1/ReportDownloader-2.0.1-20.zip" length="277804205" type="application/octet-stream" sparkle:edSignature="amT5sWf+mfX4k6Lm/GUs9mRuS7wejRnE29/suBiU6432jwDxeQ3ncsBkUqsc2pvfDPRL8pZLRYrpk9osMyzKBA=="/>
+        </item>
+        <item>
             <title>2.0</title>
             <pubDate>Sun, 06 Dec 2026 08:53:43 -0500</pubDate>
             <sparkle:version>19</sparkle:version>
