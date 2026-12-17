@@ -6,6 +6,17 @@
         <description>Updates for The Author’s Ledger Report Downloader for macOS.</description>
         <language>en</language>
         <item>
+            <title>2.0.3</title>
+            <pubDate>Wed, 16 Dec 2026 20:20:33 -0500</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[- Last downloaded now shows when a report was accepted for processing. Unchanged or discarded reports no longer move that date forward.
+- After updating, Last downloaded may show a dash until the next report is accepted. Last checked remains available.
+]]></description>
+            <enclosure url="https://github.com/cybercrs/authors-ledger-report-downloader-downloads/releases/download/v2.0.3/ReportDownloader-2.0.3-22.zip" length="277951240" type="application/octet-stream" sparkle:edSignature="jArgflmWJbfDfckKOEcuC7ueuL/IHrFrToG9318FwRYYw8U5LKLFEHbVwvzxNRr6xIgEjqyKMtajbw5CSKiSAw=="/>
+        </item>
+        <item>
             <title>2.0.2</title>
             <pubDate>Tue, 08 Dec 2026 07:53:08 -0500</pubDate>
             <sparkle:version>21</sparkle:version>
